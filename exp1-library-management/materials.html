@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Materials (Year &amp; Semester Wise) | Library</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">L</div><div>Central College Library</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Catalog</a>
+        <a class="nav-link" href="book-details.html">Book Details</a>
+        <a class="nav-link active" href="materials.html">Study Materials</a>
+        <a class="nav-link" href="student.html">Student Dashboard</a>
+        <a class="nav-link" href="admin.html">Librarian Admin</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="mat-filtered" class="target-banner">
+      Study material filter applied. Expand any material below to view notes or click Download.
+    </div>
+
+    <section class="card">
+      <div class="card-header"><h1 class="card-title">Search Material (Year &amp; Semester Wise)</h1></div>
+      <form class="form-grid" action="#mat-filtered" method="get">
+        <div class="field">
+          <label>Academic Year</label>
+          <select name="year">
+            <option value="">All Years</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option selected>3rd Year</option>
+            <option>4th Year</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Semester</label>
+          <select name="semester">
+            <option value="">All Semesters</option>
+            <option>Semester 1</option><option>Semester 2</option><option>Semester 3</option><option>Semester 4</option>
+            <option selected>Semester 5</option><option>Semester 6</option><option>Semester 7</option><option>Semester 8</option>
+          </select>
+        </div>
+        <div class="field"><label>Subject / Keyword</label><input type="text" name="subject" placeholder="CSA4305, DBMS..." /></div>
+        <div class="field" style="justify-content:flex-end;"><button type="submit" class="btn btn-primary">Search Material</button></div>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Available Study Materials</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Title &amp; Preview</th><th>Subject</th><th>Year / Semester</th><th>Type</th><th>Download</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong>HTML5, CSS3 &amp; Responsive Web Design Notes</strong>
+                <details style="margin-top:0.4rem;">
+                  <summary>View Material Summary</summary>
+                  <div class="muted">Covers semantic HTML5 tags, forms, CSS3 Flexbox/Grid, media queries, and pure CSS interactive patterns.</div>
+                </details>
+              </td>
+              <td>CSA4305 Internet Programming</td>
+              <td>Year 3 &bull; Sem 5</td>
+              <td><span class="badge badge-primary">Notes</span></td>
+              <td><a href="csa4305-notes.txt" download class="btn btn-sm btn-primary">Download</a></td>
+            </tr>
+            <tr>
+              <td>
+                <strong>CSA4305 Lab Manual (Experiments 1 &ndash; 5)</strong>
+                <details style="margin-top:0.4rem;">
+                  <summary>View Material Summary</summary>
+                  <div class="muted">Step-by-step specifications for Library, Hotel, Bus, Train, and Flight reservation experiments.</div>
+                </details>
+              </td>
+              <td>CSA4305 Internet Programming</td>
+              <td>Year 3 &bull; Sem 5</td>
+              <td><span class="badge badge-success">Lab Manual</span></td>
+              <td><a href="csa4305-notes.txt" download="CSA4305_Lab_Manual.txt" class="btn btn-sm btn-primary">Download</a></td>
+            </tr>
+            <tr>
+              <td><strong>Database Management Systems Question Bank</strong></td>
+              <td>CS2204 DBMS</td>
+              <td>Year 2 &bull; Sem 4</td>
+              <td><span class="badge badge-warning">Question Bank</span></td>
+              <td><a href="csa4305-notes.txt" download="CS2204_Question_Bank.txt" class="btn btn-sm btn-primary">Download</a></td>
+            </tr>
+            <tr>
+              <td><strong>Engineering Mathematics I Formula Sheet</strong></td>
+              <td>MA1101 Mathematics I</td>
+              <td>Year 1 &bull; Sem 1</td>
+              <td><span class="badge badge-primary">Notes</span></td>
+              <td><a href="csa4305-notes.txt" download="MA1101_Formulas.txt" class="btn btn-sm btn-primary">Download</a></td>
+            </tr>
+            <tr>
+              <td><strong>Cloud Computing &amp; Distributed Systems</strong></td>
+              <td>CS4102 Cloud Computing</td>
+              <td>Year 4 &bull; Sem 7</td>
+              <td><span class="badge badge-primary">Syllabus</span></td>
+              <td><a href="csa4305-notes.txt" download="CS4102_Syllabus.txt" class="btn btn-sm btn-primary">Download</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

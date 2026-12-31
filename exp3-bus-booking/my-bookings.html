@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Tickets &amp; Bus Comments | ExpressBus</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-bus">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">B</div><div>ExpressBus Booking</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Buses</a>
+        <a class="nav-link" href="book.html">Select Seats &amp; Book</a>
+        <a class="nav-link active" href="my-bookings.html">My Tickets &amp; Comments</a>
+        <a class="nav-link" href="admin.html">Admin &amp; Reports</a>
+        <a class="nav-link" href="login.html">Login / Register / Password</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="cancelled" class="target-banner warn">Ticket BUS-772101 cancelled and seats S1, S2 released back to bus inventory!</div>
+    <div id="commented" class="target-banner">Your comment on the bus has been posted!</div>
+
+    <section class="card">
+      <div class="card-header"><h1 class="card-title">My Bus Booking History</h1></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Ticket Ref</th><th>Bus &amp; Route</th><th>Date &amp; Time</th><th>Seats</th><th>Fare &amp; Payment</th><th>Status</th><th>Cancel Ticket</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>BUS-772101</strong></td>
+              <td>Southern Star Volvo 9600<div class="muted">Chennai &rarr; Bengaluru</div></td>
+              <td>2027-01-02 &bull; 22:00</td>
+              <td><span class="badge badge-primary">S1, S2</span></td>
+              <td>Rs. 1,900 (UPI)</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+              <td><a href="#cancelled" class="btn btn-sm btn-danger">Cancel the Booking Ticket</a></td>
+            </tr>
+            <tr>
+              <td><strong>BUS-771940</strong></td>
+              <td>Kaveri Night Sleeper<div class="muted">Chennai &rarr; Madurai</div></td>
+              <td>2026-12-18 &bull; 21:15</td>
+              <td><span class="badge">S4</span></td>
+              <td>Rs. 1,100 (Card)</td>
+              <td><span class="badge badge-success">Completed</span></td>
+              <td class="muted">&mdash;</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="grid grid-2">
+      <section class="card" id="comments">
+        <div class="card-header"><h2 class="card-title">Post Comments on a Bus</h2></div>
+        <div style="padding-bottom:0.65rem; border-bottom:1px solid var(--border); margin-bottom:0.75rem;">
+          <strong>Divya Krishnan</strong> on <strong>Southern Star Volvo 9600</strong> &bull; <span class="badge badge-warning">5/5</span>
+          <div class="muted">"Punctual departure from Koyambedu and comfortable suspension."</div>
+        </div>
+        <form action="#commented" method="get" class="form-grid">
+          <div class="field"><label>Select Bus</label><select name="bus"><option>Southern Star Volvo 9600</option><option>Kaveri Night Sleeper</option><option>Nilgiri Heritage Tour Coach</option></select></div>
+          <div class="field"><label>Rating</label><select name="rating"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></div>
+          <div class="field full-span"><label>Comment</label><textarea name="comment" rows="3" required></textarea></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Post Comment</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Booking Confirmation Email</h2></div>
+        <p><strong>Subject:</strong> Bus E-Ticket Confirmation BUS-772101</p>
+        <p class="muted">Confirmed Southern Star Volvo 9600 (Chennai &rarr; Bengaluru) on 2027-01-02 at 22:00. Seats: S1, S2. Paid Rs. 1,900 via UPI (Txn: PAY-552100).</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

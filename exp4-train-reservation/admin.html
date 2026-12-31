@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Railway Admin Panel | RailConnect</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-train">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">R</div><div>RailConnect Reservation</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Trains</a>
+        <a class="nav-link" href="reserve.html">Reserve Ticket</a>
+        <a class="nav-link" href="pnr-status.html">PNR Status &amp; Refund</a>
+        <a class="nav-link" href="dashboard.html">My Tickets &amp; Print</a>
+        <a class="nav-link active" href="admin.html">Railway Admin</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="train-saved" class="target-banner">Train details &amp; date schedule updated!</div>
+    <div id="fare-saved" class="target-banner">Fare rule saved by Zone, Class, and Date!</div>
+    <div id="refund-passed" class="target-banner">Refundable amount passed to System and credited to passenger!</div>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h1 class="card-title">Maintain Train Details &amp; Dates</h1></div>
+        <form action="#train-saved" method="get" class="form-grid">
+          <div class="field"><label>Train Number</label><input name="train_no" value="12639" required /></div>
+          <div class="field"><label>Train Name</label><input name="train_name" value="Brindavan Express" required /></div>
+          <div class="field"><label>Zone</label><select name="zone"><option>SR (Southern)</option><option>SWR (South Western)</option></select></div>
+          <div class="field"><label>Train Date</label><input type="date" name="date" value="2027-01-04" required /></div>
+          <div class="field full-span"><label>Via Details</label><input name="via" value="Arakkonam -> Katpadi -> Jolarpettai -> KJM" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Save Train Details</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Fare Details (By Zone, Class &amp; Date Wise)</h2></div>
+        <form action="#fare-saved" method="get" class="form-grid">
+          <div class="field"><label>Zone</label><select name="zone"><option>SR (Southern)</option><option>SWR (South Western)</option></select></div>
+          <div class="field"><label>Class</label><select name="class"><option>1A</option><option>2A</option><option selected>3A</option><option>SL</option><option>CC</option></select></div>
+          <div class="field"><label>Date</label><input type="date" name="date" value="2027-01-04" required /></div>
+          <div class="field"><label>Fare (Rs.)</label><input type="number" name="fare" value="980" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-success">Update Fare Rule</button></div>
+        </form>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">PNR Records, Payment Details &amp; Refund Approvals</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>PNR No</th><th>Train &amp; Date</th><th>PNR Status</th><th>Payment Details</th><th>Cancellation / Refund Action</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>PNR4012891</strong></td>
+              <td>12639 Brindavan Exp (2027-01-04)</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+              <td>Rs. 980 &bull; Online UPI (RAILTXN101)</td>
+              <td class="muted">Active</td>
+            </tr>
+            <tr>
+              <td><strong>PNR4012892</strong></td>
+              <td>12637 Pandian Exp (2027-01-04)</td>
+              <td><span class="badge badge-warning">RAC</span></td>
+              <td>Rs. 420 &bull; Offline Counter (CHALLAN-992)</td>
+              <td class="muted">Active</td>
+            </tr>
+            <tr>
+              <td><strong>PNR4012889</strong></td>
+              <td>12639 Brindavan Exp (2027-01-06)</td>
+              <td><span class="badge badge-danger">Cancel Requested</span></td>
+              <td>Rs. 980 &bull; Online Card (RAILTXN098)</td>
+              <td><a href="#refund-passed" class="btn btn-sm btn-success">Pass Refund Rs. 882 (90%)</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Bookings &amp; Profile | Grand Horizon Hotel</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-hotel">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">H</div><div>Grand Horizon Hotel</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Rooms</a>
+        <a class="nav-link" href="booking.html">Book &amp; Pay</a>
+        <a class="nav-link active" href="dashboard.html">My Bookings &amp; Profile</a>
+        <a class="nav-link" href="pages.html">Hotel Info &amp; Q&amp;A</a>
+        <a class="nav-link" href="admin.html">Admin Panel</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="changed" class="target-banner">Booking HTL-202601 updated! (Verified &ge; 3 days before arrival date).</div>
+    <div id="cancelled" class="target-banner warn">Booking HTL-202601 cancelled! Confirmation email sent.</div>
+    <div id="profile-updated" class="target-banner">Guest profile saved successfully!</div>
+
+    <section class="card">
+      <div class="card-header">
+        <h1 class="card-title">My Hotel Booking History</h1>
+        <span class="badge badge-primary">Policy: Change or Cancel &ge; 3 days before arrival</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Ref</th><th>Room Type</th><th>Check-In &rarr; Check-Out</th><th>Days Left</th><th>Total Paid</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>HTL-202601</strong></td>
+              <td>Deluxe Double (1 room)</td>
+              <td>2027-01-10 &rarr; 2027-01-12</td>
+              <td>10 days</td>
+              <td>Rs. 7,600 (UPI)</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+              <td class="actions-row">
+                <a href="#change-box" class="btn btn-sm">Change Booking</a>
+                <a href="#cancelled" class="btn btn-sm btn-danger">Cancel Booking</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>HTL-202602</strong></td>
+              <td>Standard Single (1 room)</td>
+              <td>2027-01-01 &rarr; 2027-01-02</td>
+              <td>1 day</td>
+              <td>Rs. 2,200 (Card)</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+              <td class="muted">Locked (&lt; 3 days to arrival)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="grid grid-2">
+      <section class="card" id="change-box">
+        <div class="card-header"><h2 class="card-title">Change Booking (HTL-202601)</h2></div>
+        <form action="#changed" method="get" class="form-grid">
+          <div class="field"><label>New Check-In Date</label><input type="date" name="check_in" value="2027-01-12" required /></div>
+          <div class="field"><label>New Check-Out Date</label><input type="date" name="check_out" value="2027-01-14" required /></div>
+          <div class="field"><label>Guests</label><input type="number" min="1" max="6" name="guests" value="2" required /></div>
+          <div class="field"><label>Special Requests</label><input name="req" value="High floor room" /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Save Booking Changes</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">View / Modify Guest Profile</h2></div>
+        <form action="#profile-updated" method="get" class="form-grid">
+          <div class="field"><label>Full Name</label><input name="name" value="Karthik Raja" required /></div>
+          <div class="field"><label>Email</label><input type="email" name="email" value="karthik@example.com" required /></div>
+          <div class="field"><label>Phone</label><input name="phone" value="9840011223" required /></div>
+          <div class="field"><label>Address</label><input name="address" value="Anna Nagar, Chennai" /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Save Profile</button></div>
+        </form>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Confirmation Email Receipt</h2></div>
+      <p><strong>Subject:</strong> Hotel Booking Confirmation HTL-202601</p>
+      <p class="muted">Dear Karthik Raja, your Deluxe Double (1 room) from 2027-01-10 to 2027-01-12 is CONFIRMED. Paid Rs. 7,600 via UPI (Txn: PAY-998811).</p>
+    </section>
+  </main>
+</body>
+</html>

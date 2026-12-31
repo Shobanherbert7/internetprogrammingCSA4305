@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Room &amp; Payment | Grand Horizon Hotel</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-hotel">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">H</div><div>Grand Horizon Hotel</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Rooms</a>
+        <a class="nav-link active" href="booking.html">Book &amp; Pay</a>
+        <a class="nav-link" href="dashboard.html">My Bookings &amp; Profile</a>
+        <a class="nav-link" href="pages.html">Hotel Info &amp; Q&amp;A</a>
+        <a class="nav-link" href="admin.html">Admin Panel</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="confirmed" class="target-banner">
+      Booking Confirmed (Ref: HTL-202705)! Confirmation email sent to your registered inbox. View or manage it on <a href="dashboard.html">My Bookings</a>.
+    </div>
+    <div id="reviewed" class="target-banner">Thank you! Your guest review and star rating have been published.</div>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h1 class="card-title">Room Booking &amp; Payment Gateway</h1></div>
+        <form action="#confirmed" method="get" class="form-grid">
+          <div class="field"><label>Room Type</label>
+            <select name="room_type">
+              <option>Standard Single (Rs. 2,200/night)</option>
+              <option selected>Deluxe Double (Rs. 3,800/night)</option>
+              <option>Executive Suite (Rs. 6,200/night)</option>
+              <option>Presidential Suite (Rs. 11,500/night)</option>
+            </select>
+          </div>
+          <div class="field"><label>Rooms Count</label><input type="number" min="1" max="5" name="rooms" value="1" required /></div>
+          <div class="field"><label>Check-In Date</label><input type="date" name="check_in" value="2027-01-10" required /></div>
+          <div class="field"><label>Check-Out Date</label><input type="date" name="check_out" value="2027-01-12" required /></div>
+          <div class="field"><label>Guest Name</label><input name="guest_name" value="Karthik Raja" required /></div>
+          <div class="field"><label>Guest Email</label><input type="email" name="guest_email" value="karthik@example.com" required /></div>
+          <div class="field"><label>Phone Number</label><input name="guest_phone" value="9840011223" required /></div>
+          <div class="field"><label>Guests</label><input type="number" min="1" max="6" name="guests" value="2" required /></div>
+          <div class="field full-span"><label>Special Requests</label><input name="requests" placeholder="High floor, airport pickup..." /></div>
+
+          <div class="field"><label>Payment Gateway Method</label>
+            <select name="payment_method"><option>Credit / Debit Card</option><option>UPI</option><option>NetBanking</option></select>
+          </div>
+          <div class="field"><label>Card / UPI Reference</label><input name="card_ref" value="4242-XXXX-XXXX-4242" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-success">Complete Secure Payment &amp; Confirm Booking</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Guest Reviews &amp; Ratings</h2></div>
+        <div style="padding-bottom:0.75rem; border-bottom:1px solid var(--border); margin-bottom:0.75rem;">
+          <strong>Karthik Raja</strong> &bull; <span class="badge badge-warning">5 / 5 Stars</span>
+          <div class="muted">Deluxe Double &mdash; "Spotless rooms, sea breeze balcony, and instant online booking confirmation."</div>
+        </div>
+        <div style="padding-bottom:0.75rem; border-bottom:1px solid var(--border); margin-bottom:0.75rem;">
+          <strong>Meenakshi S.</strong> &bull; <span class="badge badge-warning">4 / 5 Stars</span>
+          <div class="muted">Executive Suite &mdash; "Great lounge access and convenient airport shuttle."</div>
+        </div>
+
+        <form action="#reviewed" method="get" class="form-grid">
+          <div class="field"><label>Room Stayed</label>
+            <select name="room"><option>Standard Single</option><option>Deluxe Double</option><option>Executive Suite</option><option>Presidential Suite</option></select>
+          </div>
+          <div class="field"><label>Rating</label>
+            <select name="rating"><option>5 Stars</option><option>4 Stars</option><option>3 Stars</option><option>2 Stars</option><option>1 Star</option></select>
+          </div>
+          <div class="field full-span"><label>Your Review</label><textarea name="comment" rows="3" required></textarea></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Post Review &amp; Rating</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

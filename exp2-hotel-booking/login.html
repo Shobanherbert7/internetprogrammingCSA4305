@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login &amp; Register | Grand Horizon Hotel</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-hotel">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">H</div><div>Grand Horizon Hotel</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Rooms</a>
+        <a class="nav-link" href="booking.html">Book &amp; Pay</a>
+        <a class="nav-link" href="dashboard.html">My Bookings &amp; Profile</a>
+        <a class="nav-link" href="pages.html">Hotel Info &amp; Q&amp;A</a>
+        <a class="nav-link" href="admin.html">Admin Panel</a>
+        <a class="nav-link active" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="hotel-registered" class="target-banner">Guest account created! You can now view your dashboard and book rooms.</div>
+    <div class="grid grid-3">
+      <section class="card">
+        <div class="card-header"><h1 class="card-title">Guest Login</h1></div>
+        <form action="dashboard.html" method="get" class="form-grid">
+          <div class="field full-span"><label>Email</label><input type="email" name="email" value="karthik@example.com" required /></div>
+          <div class="field full-span"><label>Password</label><input type="password" name="password" value="User@123" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Login as Guest</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Administrator Login</h2></div>
+        <form action="admin.html" method="get" class="form-grid">
+          <div class="field full-span"><label>Admin Email</label><input type="email" name="email" value="admin@grandhotel.com" required /></div>
+          <div class="field full-span"><label>Password</label><input type="password" name="password" value="Admin@123" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-warning">Login as Admin</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Register at Hotel</h2></div>
+        <form action="#hotel-registered" method="get" class="form-grid">
+          <div class="field full-span"><label>Full Name</label><input name="name" required /></div>
+          <div class="field full-span"><label>Email</label><input type="email" name="email" required /></div>
+          <div class="field full-span"><label>Phone</label><input name="phone" required /></div>
+          <div class="field full-span"><label>Password</label><input type="password" name="password" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-success">Create Account</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Print Ticket Page | SkyWay GDS</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-flight">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">F</div><div>SkyWay GDS Flights</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Flight</a>
+        <a class="nav-link" href="book-ticket.html">Book Ticket</a>
+        <a class="nav-link" href="payment.html">Payment</a>
+        <a class="nav-link" href="my-tickets.html">My Ticket</a>
+        <a class="nav-link" href="booking-status.html">Booking Status</a>
+        <a class="nav-link active" href="print-ticket.html">Print Ticket</a>
+        <a class="nav-link" href="cancel-ticket.html">Cancel Ticket</a>
+        <a class="nav-link" href="feedback.html">Feedback</a>
+        <a class="nav-link" href="admin.html">Admin Report</a>
+        <a class="nav-link" href="login.html">Login / Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-header no-print">
+        <h1 class="card-title">Print Ticket Page &mdash; E-Ticket &amp; Boarding Pass</h1>
+        <span class="badge badge-primary">Use Browser Print (Ctrl+P)</span>
+      </div>
+
+      <div class="ticket-sheet">
+        <div class="actions-row" style="justify-content:space-between;">
+          <h2 style="margin:0;">AIR INDIA &mdash; ELECTRONIC TICKET (AI-540)</h2>
+          <span class="badge badge-success">CONFIRMED</span>
+        </div>
+        <hr style="border:none; border-top:1px solid var(--border); margin:0.85rem 0;" />
+        <div class="grid grid-3">
+          <div><div class="muted">Booking Reference</div><strong>FLT80241</strong></div>
+          <div><div class="muted">Passenger Name</div><strong>Ananya Iyer (IND-P908211)</strong></div>
+          <div><div class="muted">Cabin Class &amp; Seat</div><strong>Economy &bull; Seat 4A</strong></div>
+          <div><div class="muted">Route</div><strong>Chennai (MAA) &rarr; New Delhi (DEL)</strong></div>
+          <div><div class="muted">Departure</div><strong>2027-01-03 &bull; 06:45 (Terminal 1)</strong></div>
+          <div><div class="muted">Arrival &amp; Duration</div><strong>2027-01-03 &bull; 09:35 (2h 50m)</strong></div>
+        </div>
+        <p style="margin-top:0.9rem;"><strong>Payment:</strong> Rs. 5,600 via Credit Card (Txn: AIRTXN7001) &bull; <strong>GDS Source:</strong> Amadeus GDS</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

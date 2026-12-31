@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Train Tickets &amp; Print | RailConnect</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-train">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">R</div><div>RailConnect Reservation</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Trains</a>
+        <a class="nav-link" href="reserve.html">Reserve Ticket</a>
+        <a class="nav-link" href="pnr-status.html">PNR Status &amp; Refund</a>
+        <a class="nav-link active" href="dashboard.html">My Tickets &amp; Print</a>
+        <a class="nav-link" href="admin.html">Railway Admin</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card no-print">
+      <div class="card-header"><h1 class="card-title">My Railway Booking History</h1></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>PNR</th><th>Train</th><th>Journey</th><th>Class / Seat</th><th>Status</th><th>Fare &amp; Payment</th><th>Refund Status</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>PNR4012891</strong></td>
+              <td>12639 Brindavan Exp</td>
+              <td>MAS &rarr; SBC (2027-01-04)</td>
+              <td>3A / B1-22</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+              <td>Rs. 980 (Online UPI)</td>
+              <td>&mdash;</td>
+            </tr>
+            <tr>
+              <td><strong>PNR4012892</strong></td>
+              <td>12637 Pandian Exp</td>
+              <td>MS &rarr; MDU (2027-01-04)</td>
+              <td>SL / RAC-7</td>
+              <td><span class="badge badge-warning">RAC</span></td>
+              <td>Rs. 420 (Offline Counter)</td>
+              <td>&mdash;</td>
+            </tr>
+            <tr>
+              <td><strong>PNR4012880</strong></td>
+              <td>12007 Shatabdi Exp</td>
+              <td>MAS &rarr; MYS (2026-12-20)</td>
+              <td>CC / C2-14</td>
+              <td><span class="badge badge-danger">Cancelled</span></td>
+              <td>Rs. 790 (Online Card)</td>
+              <td><span class="badge badge-success">Refund Credited (Rs. 711)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header no-print">
+        <h2 class="card-title">Printable E-Ticket (Use Browser Print Ctrl+P)</h2>
+      </div>
+      <div class="ticket-sheet">
+        <div class="actions-row" style="justify-content:space-between;">
+          <h3 style="margin:0;">INDIAN RAILWAYS &mdash; ELECTRONIC RESERVATION SLIP</h3>
+          <span class="badge badge-success">CONFIRMED</span>
+        </div>
+        <hr style="border:none; border-top:1px solid var(--border); margin:0.75rem 0;" />
+        <div class="grid grid-3">
+          <div><div class="muted">PNR Number</div><strong>PNR4012891</strong></div>
+          <div><div class="muted">Train No. &amp; Name</div><strong>12639 Brindavan Express</strong></div>
+          <div><div class="muted">Class &amp; Coach/Seat</div><strong>3A &bull; B1-22 (Lower)</strong></div>
+          <div><div class="muted">From &rarr; To</div><strong>Chennai Central (MAS) &rarr; Bengaluru (SBC)</strong></div>
+          <div><div class="muted">Date &amp; Departure</div><strong>2027-01-04 &bull; 07:50</strong></div>
+          <div><div class="muted">Arrival</div><strong>2027-01-04 &bull; 13:30</strong></div>
+        </div>
+        <p style="margin-top:0.85rem;"><strong>Passenger:</strong> Suresh Babu (29/M) &nbsp;|&nbsp; <strong>Payment:</strong> Rs. 980 via Online UPI (Txn: RAILTXN101)</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

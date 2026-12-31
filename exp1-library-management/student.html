@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard | Central College Library</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">L</div><div>Central College Library</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Catalog</a>
+        <a class="nav-link" href="book-details.html">Book Details</a>
+        <a class="nav-link" href="materials.html">Study Materials</a>
+        <a class="nav-link active" href="student.html">Student Dashboard</a>
+        <a class="nav-link" href="admin.html">Librarian Admin</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="fine-paid" class="target-banner">Fine payment recorded! Receipt #LIBFIN-8821 generated.</div>
+    <div id="profile-saved" class="target-banner">Student profile updated successfully.</div>
+
+    <div class="grid grid-3" style="margin-bottom:1rem;">
+      <div class="stat-card"><div class="stat-label">Student</div><div class="stat-value">Arjun Kumar</div><div class="muted">Roll No: CSA2301</div></div>
+      <div class="stat-card"><div class="stat-label">Books Issued</div><div class="stat-value">2 Active</div><div class="muted">1 Overdue</div></div>
+      <div class="stat-card"><div class="stat-label">Pending Fine</div><div class="stat-value" style="color:var(--danger);">Rs. 30</div><div class="muted">Rs. 5 / overdue day</div></div>
+    </div>
+
+    <section class="card">
+      <div class="card-header"><h1 class="card-title">My Borrow History Book (Issue Date &amp; Exp Date)</h1></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Book Title &amp; ISBN</th><th>Issue Date</th><th>Exp Date</th><th>Return Date</th><th>Status</th><th>Fine</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>The C Programming Language</strong><div class="muted">978-0131103627</div></td>
+              <td>2026-12-11</td>
+              <td>2026-12-25</td>
+              <td>&mdash;</td>
+              <td><span class="badge badge-danger">Overdue (6 days)</span></td>
+              <td>Rs. 30</td>
+            </tr>
+            <tr>
+              <td><strong>Introduction to Algorithms</strong><div class="muted">978-0262033848</div></td>
+              <td>2026-12-28</td>
+              <td>2027-01-11</td>
+              <td>&mdash;</td>
+              <td><span class="badge badge-warning">Issued</span></td>
+              <td>Rs. 0</td>
+            </tr>
+            <tr>
+              <td><strong>Designing Data-Intensive Applications</strong><div class="muted">978-1491950296</div></td>
+              <td>2026-12-01</td>
+              <td>2026-12-15</td>
+              <td>2026-12-14</td>
+              <td><span class="badge badge-success">Returned</span></td>
+              <td>Rs. 0</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Check Fine</h2></div>
+        <table>
+          <thead><tr><th>Reason</th><th>Amount</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Late return (6 days @ Rs. 5/day)</td>
+              <td><strong>Rs. 30</strong></td>
+              <td><span class="badge badge-danger">Unpaid</span></td>
+              <td><a href="#fine-paid" class="btn btn-sm btn-success">Pay Fine</a></td>
+            </tr>
+            <tr>
+              <td>Previous semester library clearance</td>
+              <td><strong>Rs. 15</strong></td>
+              <td><span class="badge badge-success">Paid</span></td>
+              <td class="muted">Cleared</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">My Profile</h2></div>
+        <form action="#profile-saved" method="get" class="form-grid">
+          <div class="field"><label>Full Name</label><input name="name" value="Arjun Kumar" required /></div>
+          <div class="field"><label>Roll Number</label><input name="roll" value="CSA2301" required /></div>
+          <div class="field"><label>Department</label><input name="dept" value="Computer Science" required /></div>
+          <div class="field"><label>Year / Semester</label><input name="ys" value="3rd Year / Sem 5" required /></div>
+          <div class="field full-span"><label>Email</label><input type="email" name="email" value="arjun@college.edu" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Update Profile</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login, Registration, Change &amp; Forgot Password | ExpressBus</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-bus">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">B</div><div>ExpressBus Booking</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Buses</a>
+        <a class="nav-link" href="book.html">Select Seats &amp; Book</a>
+        <a class="nav-link" href="my-bookings.html">My Tickets &amp; Comments</a>
+        <a class="nav-link" href="admin.html">Admin &amp; Reports</a>
+        <a class="nav-link active" href="login.html">Login / Register / Password</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="registered" class="target-banner">User registered successfully! You can now log in and book seats.</div>
+    <div id="pw-changed" class="target-banner">Password changed successfully!</div>
+    <div id="pw-reset" class="target-banner">Password reset link/verification completed!</div>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h1 class="card-title">User Authentication (Login)</h1></div>
+        <form action="my-bookings.html" method="get" class="form-grid">
+          <div class="field full-span"><label>Email</label><input type="email" name="email" value="divya@example.com" required /></div>
+          <div class="field full-span"><label>Password</label><input type="password" name="password" value="User@123" required /></div>
+          <div class="field full-span actions-row">
+            <button type="submit" class="btn btn-primary">User Login</button>
+            <a href="admin.html" class="btn">Admin Login &rarr;</a>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">User Registration</h2></div>
+        <form action="#registered" method="get" class="form-grid">
+          <div class="field"><label>Full Name</label><input name="name" required /></div>
+          <div class="field"><label>Phone</label><input name="phone" required /></div>
+          <div class="field full-span"><label>Email</label><input type="email" name="email" required /></div>
+          <div class="field full-span"><label>Password</label><input type="password" name="password" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-success">Register</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Change Password</h2></div>
+        <form action="#pw-changed" method="get" class="form-grid">
+          <div class="field full-span"><label>Current Password</label><input type="password" name="current_pw" required /></div>
+          <div class="field full-span"><label>New Password</label><input type="password" name="new_pw" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Change Password</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Forgot Password</h2></div>
+        <form action="#pw-reset" method="get" class="form-grid">
+          <div class="field full-span"><label>Registered Email</label><input type="email" name="email" required /></div>
+          <div class="field full-span"><label>Security Answer (Favorite City)</label><input name="hint" required /></div>
+          <div class="field full-span"><label>New Password</label><input type="password" name="new_pw" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-warning">Reset Password</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

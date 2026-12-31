@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bus Admin &amp; Reports | ExpressBus</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-bus">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">B</div><div>ExpressBus Booking</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Buses</a>
+        <a class="nav-link" href="book.html">Select Seats &amp; Book</a>
+        <a class="nav-link" href="my-bookings.html">My Tickets &amp; Comments</a>
+        <a class="nav-link active" href="admin.html">Admin &amp; Reports</a>
+        <a class="nav-link" href="login.html">Login / Register / Password</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="cat-added" class="target-banner">New Bus Category added!</div>
+    <div id="bus-updated" class="target-banner">Bus Information added / updated!</div>
+    <div id="news-posted" class="target-banner">News bulletin published!</div>
+    <div id="comment-deleted" class="target-banner warn">Comment removed by Admin.</div>
+
+    <div class="grid grid-4" style="margin-bottom:1rem;">
+      <div class="stat-card"><div class="stat-label">Total Bookings</div><div class="stat-value">42</div></div>
+      <div class="stat-card"><div class="stat-label">Active Buses</div><div class="stat-value">4</div></div>
+      <div class="stat-card"><div class="stat-label">Registered Users</div><div class="stat-value">18</div></div>
+      <div class="stat-card"><div class="stat-label">Total Revenue</div><div class="stat-value">Rs. 38,400</div></div>
+    </div>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h1 class="card-title">Add Bus Category (Volvo, Sleeper Coach, Coach...)</h1></div>
+        <form action="#cat-added" method="get" class="form-grid">
+          <div class="field"><label>Category Name</label><input name="cat_name" placeholder="e.g. Volvo Multi-Axle" required /></div>
+          <div class="field"><label>Description</label><input name="desc" placeholder="Luxury AC coach" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Add Bus Category</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Manage News</h2></div>
+        <form action="#news-posted" method="get" class="form-grid">
+          <div class="field"><label>News Title</label><input name="title" required /></div>
+          <div class="field"><label>Announcement</label><input name="body" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Publish News</button></div>
+        </form>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Add / Update Bus Information</h2></div>
+      <form action="#bus-updated" method="get" class="form-grid">
+        <div class="field"><label>Bus Number</label><input name="bus_no" value="TN-01-VL-4501" required /></div>
+        <div class="field"><label>Bus Type / Category</label>
+          <select name="category"><option>Volvo Multi-Axle AC</option><option>Sleeper Coach</option><option>Semi-Sleeper Coach</option><option>Express Coach</option></select>
+        </div>
+        <div class="field"><label>Photo URL / Asset</label><input name="photo" value="volvo-9600.jpg" /></div>
+        <div class="field"><label>Location of Tour</label><input name="tour" value="Kanchipuram - Vellore - Hosur" required /></div>
+        <div class="field"><label>Available Seats</label><input type="number" name="seats" value="24" required /></div>
+        <div class="field"><label>Fare (Rs.)</label><input type="number" name="fare" value="950" required /></div>
+        <div class="field full-span"><label>Description</label><textarea name="desc" rows="2" required>Overnight luxury Volvo coach with Wi-Fi and charging ports.</textarea></div>
+        <div class="field full-span"><button type="submit" class="btn btn-success">Update Bus Information</button></div>
+      </form>
+    </section>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Maintain Registered Users</h2></div>
+        <table>
+          <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Divya Krishnan</td><td>divya@example.com</td><td>9845012345</td><td><span class="badge badge-success">Active</span></td></tr>
+            <tr><td>Prakash R.</td><td>prakash@example.com</td><td>9840112233</td><td><span class="badge badge-success">Active</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Maintain Comments</h2></div>
+        <table>
+          <thead><tr><th>User</th><th>Bus</th><th>Comment</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td>Divya K.</td><td>Volvo 9600</td><td>Punctual and clean!</td><td><a href="#comment-deleted" class="btn btn-sm btn-danger">Remove</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Report Generation (Route &amp; Revenue Summary)</h2><span class="badge badge-primary">Print Ready</span></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Bus No</th><th>Category</th><th>Route</th><th>Booked Seats</th><th>Revenue</th></tr></thead>
+          <tbody>
+            <tr><td>TN-01-VL-4501</td><td>Volvo Multi-Axle AC</td><td>Chennai &rarr; Bengaluru</td><td>18 / 24</td><td>Rs. 17,100</td></tr>
+            <tr><td>TN-58-SL-8820</td><td>Sleeper Coach</td><td>Chennai &rarr; Madurai</td><td>14 / 20</td><td>Rs. 15,400</td></tr>
+            <tr><td>KA-01-SC-3310</td><td>Semi-Sleeper Coach</td><td>Bengaluru &rarr; Mysuru</td><td>12 / 28</td><td>Rs. 5,760</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

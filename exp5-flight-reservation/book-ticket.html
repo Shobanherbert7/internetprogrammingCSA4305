@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Ticket Page | SkyWay GDS</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-flight">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">F</div><div>SkyWay GDS Flights</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Flight</a>
+        <a class="nav-link active" href="book-ticket.html">Book Ticket</a>
+        <a class="nav-link" href="payment.html">Payment</a>
+        <a class="nav-link" href="my-tickets.html">My Ticket</a>
+        <a class="nav-link" href="booking-status.html">Booking Status</a>
+        <a class="nav-link" href="print-ticket.html">Print Ticket</a>
+        <a class="nav-link" href="cancel-ticket.html">Cancel Ticket</a>
+        <a class="nav-link" href="feedback.html">Feedback</a>
+        <a class="nav-link" href="admin.html">Admin Report</a>
+        <a class="nav-link" href="login.html">Login / Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h1 class="card-title">Book Ticket Page &mdash; Air India AI-540</h1>
+          <div class="muted">Chennai (MAA) &rarr; New Delhi (DEL) &bull; 2027-01-03 &bull; 06:45 &rarr; 09:35</div>
+        </div>
+        <span class="badge badge-primary">Amadeus GDS</span>
+      </div>
+
+      <form action="payment.html" method="get" class="grid grid-2">
+        <div>
+          <h3 style="margin-top:0;">Select Cabin Seat (Pure CSS Radio)</h3>
+          <div class="seat-grid">
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="1A" id="f1a" /><label class="seat-label" for="f1a">1A</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="1B" id="f1b" /><label class="seat-label" for="f1b">1B</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="1C" id="f1c" /><label class="seat-label" for="f1c">1C</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="1D" id="f1d" /><label class="seat-label" for="f1d">1D</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="2A" id="f2a" /><label class="seat-label" for="f2a">2A</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="2B" id="f2b" checked /><label class="seat-label" for="f2b">2B</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="2C" id="f2c" /><label class="seat-label" for="f2c">2C</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="2D" id="f2d" /><label class="seat-label" for="f2d">2D</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="3A" id="f3a" /><label class="seat-label" for="f3a">3A</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="3B" id="f3b" /><label class="seat-label" for="f3b">3B</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="3C" id="f3c" /><label class="seat-label" for="f3c">3C</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="3D" id="f3d" /><label class="seat-label" for="f3d">3D</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="4A" id="f4a" disabled /><label class="seat-label" for="f4a">4A</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="4B" id="f4b" /><label class="seat-label" for="f4b">4B</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="4C" id="f4c" /><label class="seat-label" for="f4c">4C</label></div>
+            <div class="seat-item"><input class="seat-input" type="radio" name="seat" value="4D" id="f4d" /><label class="seat-label" for="f4d">4D</label></div>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="field"><label>Cabin Class</label><select name="cabin_class"><option>Economy (Rs. 5,600)</option><option>Business (Rs. 14,200)</option><option>First (Rs. 24,000)</option></select></div>
+          <div class="field"><label>Passenger Name</label><input name="passenger_name" value="Ananya Iyer" required /></div>
+          <div class="field"><label>Email</label><input type="email" name="email" value="ananya@example.com" required /></div>
+          <div class="field"><label>Phone</label><input name="phone" value="9840998877" required /></div>
+          <div class="field full-span"><label>Passport / Govt Photo ID</label><input name="passport" value="IND-P908211" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Continue to Ticket Payment Page &rarr;</button></div>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

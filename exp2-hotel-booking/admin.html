@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Admin Panel | Grand Horizon Hotel</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-hotel">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">H</div><div>Grand Horizon Hotel</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Rooms</a>
+        <a class="nav-link" href="booking.html">Book &amp; Pay</a>
+        <a class="nav-link" href="dashboard.html">My Bookings &amp; Profile</a>
+        <a class="nav-link" href="pages.html">Hotel Info &amp; Q&amp;A</a>
+        <a class="nav-link active" href="admin.html">Admin Panel</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="room-saved" class="target-banner">Room quantity and price updated!</div>
+    <div id="admin-bk-updated" class="target-banner">Booking details updated by Administrator!</div>
+    <div id="admin-bk-cancelled" class="target-banner warn">Booking cancelled by Administrator!</div>
+    <div id="page-saved" class="target-banner">Static hotel page content updated!</div>
+
+    <section class="card">
+      <div class="card-header"><h1 class="card-title">Manage Four Room Types (Quantity &amp; Price)</h1></div>
+      <div class="grid grid-2">
+        <form action="#room-saved" method="get" class="card" style="margin:0;">
+          <h3 style="margin:0 0 0.5rem;">1. Standard Single</h3>
+          <div class="form-grid">
+            <div class="field"><label>Price (Rs.)</label><input type="number" name="price" value="2200" required /></div>
+            <div class="field"><label>Total Quantity</label><input type="number" name="qty" value="8" required /></div>
+            <div class="field full-span"><button type="submit" class="btn btn-sm btn-primary">Save Standard Single</button></div>
+          </div>
+        </form>
+        <form action="#room-saved" method="get" class="card" style="margin:0;">
+          <h3 style="margin:0 0 0.5rem;">2. Deluxe Double</h3>
+          <div class="form-grid">
+            <div class="field"><label>Price (Rs.)</label><input type="number" name="price" value="3800" required /></div>
+            <div class="field"><label>Total Quantity</label><input type="number" name="qty" value="6" required /></div>
+            <div class="field full-span"><button type="submit" class="btn btn-sm btn-primary">Save Deluxe Double</button></div>
+          </div>
+        </form>
+        <form action="#room-saved" method="get" class="card" style="margin:0;">
+          <h3 style="margin:0 0 0.5rem;">3. Executive Suite</h3>
+          <div class="form-grid">
+            <div class="field"><label>Price (Rs.)</label><input type="number" name="price" value="6200" required /></div>
+            <div class="field"><label>Total Quantity</label><input type="number" name="qty" value="4" required /></div>
+            <div class="field full-span"><button type="submit" class="btn btn-sm btn-primary">Save Executive Suite</button></div>
+          </div>
+        </form>
+        <form action="#room-saved" method="get" class="card" style="margin:0;">
+          <h3 style="margin:0 0 0.5rem;">4. Presidential Suite</h3>
+          <div class="form-grid">
+            <div class="field"><label>Price (Rs.)</label><input type="number" name="price" value="11500" required /></div>
+            <div class="field"><label>Total Quantity</label><input type="number" name="qty" value="2" required /></div>
+            <div class="field full-span"><button type="submit" class="btn btn-sm btn-primary">Save Presidential Suite</button></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Manage Any Specific Booking</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Ref</th><th>Guest</th><th>Room</th><th>Dates</th><th>Status</th><th>Admin Actions</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>HTL-202601</strong></td><td>Karthik Raja</td><td>Deluxe Double</td><td>2027-01-10 &rarr; 2027-01-12</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+              <td class="actions-row"><a href="#admin-bk-updated" class="btn btn-sm">Change Details</a><a href="#admin-bk-cancelled" class="btn btn-sm btn-danger">Cancel Booking</a></td>
+            </tr>
+            <tr>
+              <td><strong>HTL-202602</strong></td><td>Karthik Raja</td><td>Standard Single</td><td>2027-01-01 &rarr; 2027-01-02</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+              <td class="actions-row"><a href="#admin-bk-updated" class="btn btn-sm">Change Details</a><a href="#admin-bk-cancelled" class="btn btn-sm btn-danger">Cancel Booking</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Modify Static Pages (After Admin Login)</h2></div>
+      <div class="grid grid-2">
+        <form action="#page-saved" method="get" class="card" style="margin:0;">
+          <div class="field"><label>Page</label>
+            <select name="slug">
+              <option>Room Information</option>
+              <option>About Us Information</option>
+              <option>Contact Us Information</option>
+              <option>Customer Service Q&amp;A Details</option>
+              <option>Local Travel &amp; Shipping Guide</option>
+              <option>Privacy Policy</option>
+            </select>
+          </div>
+          <div class="field" style="margin:0.5rem 0;"><label>Page Content</label><textarea name="content" rows="3" required>Grand Horizon Hotel offers four signature room categories with 24/7 digital support.</textarea></div>
+          <button type="submit" class="btn btn-primary btn-sm">Update Static Page</button>
+        </form>
+
+        <div class="card" style="margin:0;">
+          <h3 style="margin-top:0;">User Accounts</h3>
+          <table>
+            <thead><tr><th>Name</th><th>Email</th><th>Role</th></tr></thead>
+            <tbody>
+              <tr><td>Hotel Administrator</td><td>admin@grandhotel.com</td><td><span class="badge badge-primary">Admin</span></td></tr>
+              <tr><td>Karthik Raja</td><td>karthik@example.com</td><td><span class="badge">User</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

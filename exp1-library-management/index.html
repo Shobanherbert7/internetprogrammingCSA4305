@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Library Catalog | CSA4305 Exp 1</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <div class="brand-badge">L</div>
+        <div>
+          <div>Central College Library</div>
+          <div class="muted" style="font-size:0.75rem;">CSA4305 Lab Experiment 1</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a class="nav-link active" href="index.html">Catalog</a>
+        <a class="nav-link" href="book-details.html">Book Details</a>
+        <a class="nav-link" href="materials.html">Study Materials</a>
+        <a class="nav-link" href="student.html">Student Dashboard</a>
+        <a class="nav-link" href="admin.html">Librarian Admin</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>College Library Catalog &amp; Operations Portal</h1>
+      <p>Search textbooks, check live shelf availability, view book details, access year &amp; semester study materials, track borrow history, and calculate fines.</p>
+    </section>
+
+    <div id="search-submitted" class="target-banner">
+      Search filter applied to the library catalog below. Click "View Book Details" on any title for full ISBN, shelf location, and borrowing options.
+    </div>
+
+    <section class="card">
+      <div class="card-header">
+        <h2 class="card-title">Search Books</h2>
+        <span class="badge badge-primary">6 Titles &bull; 31 Copies</span>
+      </div>
+      <form class="form-grid" action="#search-submitted" method="get">
+        <div class="field">
+          <label for="q">Title, Author, or ISBN</label>
+          <input id="q" name="q" type="text" placeholder="e.g. Algorithms, Kernighan, 978-0262..." />
+        </div>
+        <div class="field">
+          <label for="cat">Category</label>
+          <select id="cat" name="category">
+            <option value="">All Categories</option>
+            <option>Programming</option>
+            <option>Algorithms</option>
+            <option>Databases</option>
+            <option>Networking</option>
+            <option>Web Development</option>
+          </select>
+        </div>
+        <div class="field" style="justify-content:flex-end;">
+          <button type="submit" class="btn btn-primary">Search Book</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="grid grid-3">
+      <article class="card">
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-primary">Programming</span>
+          <span class="badge badge-success">5 / 6 Available</span>
+        </div>
+        <h3 style="margin:0.45rem 0 0.2rem;">The C Programming Language</h3>
+        <div class="muted">Brian W. Kernighan &amp; Dennis Ritchie</div>
+        <p class="muted" style="font-size:0.82rem;">ISBN: 978-0131103627 &bull; Shelf: CS-101</p>
+        <a href="book-details.html" class="btn btn-sm btn-primary">View Book Details</a>
+      </article>
+
+      <article class="card">
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-primary">Algorithms</span>
+          <span class="badge badge-success">4 / 5 Available</span>
+        </div>
+        <h3 style="margin:0.45rem 0 0.2rem;">Introduction to Algorithms</h3>
+        <div class="muted">Thomas H. Cormen, Charles Leiserson</div>
+        <p class="muted" style="font-size:0.82rem;">ISBN: 978-0262033848 &bull; Shelf: CS-104</p>
+        <a href="book-details.html#clrs" class="btn btn-sm btn-primary">View Book Details</a>
+      </article>
+
+      <article class="card">
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-primary">Databases</span>
+          <span class="badge badge-success">3 / 4 Available</span>
+        </div>
+        <h3 style="margin:0.45rem 0 0.2rem;">Designing Data-Intensive Applications</h3>
+        <div class="muted">Martin Kleppmann</div>
+        <p class="muted" style="font-size:0.82rem;">ISBN: 978-1491950296 &bull; Shelf: DB-301</p>
+        <a href="book-details.html#ddia" class="btn btn-sm btn-primary">View Book Details</a>
+      </article>
+
+      <article class="card">
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-primary">Networking</span>
+          <span class="badge badge-success">5 / 5 Available</span>
+        </div>
+        <h3 style="margin:0.45rem 0 0.2rem;">Computer Networking: Top-Down</h3>
+        <div class="muted">James F. Kurose &amp; Keith W. Ross</div>
+        <p class="muted" style="font-size:0.82rem;">ISBN: 978-0132126953 &bull; Shelf: NW-110</p>
+        <a href="book-details.html" class="btn btn-sm btn-primary">View Book Details</a>
+      </article>
+
+      <article class="card">
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-primary">Web Development</span>
+          <span class="badge badge-success">7 / 7 Available</span>
+        </div>
+        <h3 style="margin:0.45rem 0 0.2rem;">Learning Web Design (HTML &amp; CSS)</h3>
+        <div class="muted">Jennifer Niederst Robbins</div>
+        <p class="muted" style="font-size:0.82rem;">ISBN: 978-1492078005 &bull; Shelf: WEB-05</p>
+        <a href="book-details.html" class="btn btn-sm btn-primary">View Book Details</a>
+      </article>
+
+      <article class="card">
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-primary">Software Engineering</span>
+          <span class="badge badge-danger">0 / 4 Available</span>
+        </div>
+        <h3 style="margin:0.45rem 0 0.2rem;">Clean Architecture</h3>
+        <div class="muted">Robert C. Martin</div>
+        <p class="muted" style="font-size:0.82rem;">ISBN: 978-0134494166 &bull; Shelf: CS-210</p>
+        <a href="book-details.html" class="btn btn-sm">View Book Details</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">Central College Library Portal &bull; HTML5 &amp; CSS3 Only</footer>
+</body>
+</html>

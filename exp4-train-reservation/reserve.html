@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reserve Ticket &amp; Payment | RailConnect</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-train">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">R</div><div>RailConnect Reservation</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Trains</a>
+        <a class="nav-link active" href="reserve.html">Reserve Ticket</a>
+        <a class="nav-link" href="pnr-status.html">PNR Status &amp; Refund</a>
+        <a class="nav-link" href="dashboard.html">My Tickets &amp; Print</a>
+        <a class="nav-link" href="admin.html">Railway Admin</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="pnr-generated" class="target-banner">
+      Ticket Reserved! Generated <strong>PNR: PNR4012895</strong> (Status: Confirmed, Coach B1 Seat 22). Payment details recorded and sent to Railway Admin. View &amp; print on <a href="dashboard.html">My Tickets</a>.
+    </div>
+
+    <section class="card">
+      <div class="card-header">
+        <h1 class="card-title">Passenger Reservation Form (12639 Brindavan Express)</h1>
+        <a href="login.html" class="badge badge-primary">Logged in: Suresh Babu</a>
+      </div>
+
+      <form action="#pnr-generated" method="get" class="form-grid">
+        <div class="field"><label>Date of Journey</label><input type="date" name="journey_date" value="2027-01-04" required /></div>
+        <div class="field"><label>Origin Station</label><input name="origin" value="Chennai Central (MAS)" required /></div>
+        <div class="field"><label>Destination Station</label><input name="destination" value="Bengaluru City (SBC)" required /></div>
+        <div class="field"><label>Class Type</label>
+          <select name="class_type"><option>1A</option><option>2A</option><option selected>3A</option><option>SL</option><option>CC</option></select>
+        </div>
+
+        <div class="field"><label>Passenger 1 Name</label><input name="p1_name" value="Suresh Babu" required /></div>
+        <div class="field"><label>Age</label><input type="number" min="1" max="120" name="p1_age" value="29" required /></div>
+        <div class="field"><label>Gender</label><select name="p1_gender"><option>Male</option><option>Female</option><option>Other</option></select></div>
+        <div class="field"><label>Berth Preference</label><select name="p1_berth"><option>Lower</option><option>Middle</option><option>Upper</option><option>Side Lower</option></select></div>
+
+        <div class="field"><label>Passenger 2 Name (Optional)</label><input name="p2_name" placeholder="Co-passenger name" /></div>
+        <div class="field"><label>Passenger 2 Age</label><input type="number" min="1" max="120" name="p2_age" /></div>
+
+        <div class="field"><label>Payment Mode (Online / Offline)</label>
+          <select name="payment_mode">
+            <option>Online (UPI / Card / NetBanking)</option>
+            <option>Offline (Station Counter / E-Challan)</option>
+          </select>
+        </div>
+        <div class="field"><label>Payment Ref / Challan No</label><input name="txn_ref" value="RAILTXN901" required /></div>
+
+        <div class="field full-span">
+          <button type="submit" class="btn btn-success">Pay Fare (Rs. 980) &amp; Generate PNR Ticket</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

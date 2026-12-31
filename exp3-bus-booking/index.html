@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExpressBus Ticket Booking | CSA4305 Exp 3</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-bus">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">B</div><div><div>ExpressBus Booking</div><div class="muted" style="font-size:0.75rem;">CSA4305 Lab Experiment 3</div></div></a>
+      <nav class="nav-links">
+        <a class="nav-link active" href="index.html">Search Buses</a>
+        <a class="nav-link" href="book.html">Select Seats &amp; Book</a>
+        <a class="nav-link" href="my-bookings.html">My Tickets &amp; Comments</a>
+        <a class="nav-link" href="admin.html">Admin &amp; Reports</a>
+        <a class="nav-link" href="login.html">Login / Register / Password</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Online Bus Ticket Booking System</h1>
+      <p>Search buses by route, date, and time. Select seats interactively, pay securely, cancel tickets, post comments, and manage schedules &amp; reports.</p>
+    </section>
+
+    <section class="card" style="background:#faf5ff; border-color:#ddd6fe;">
+      <strong>Latest Service News:</strong>
+      <div><span class="badge badge-primary">Festive Special</span> Additional Volvo Multi-Axle coaches added on Chennai &ndash; Bengaluru &amp; Madurai routes.</div>
+      <div><span class="badge badge-success">Zero Fee</span> Instant UPI checkout with automatic email e-ticket receipt.</div>
+    </section>
+
+    <div id="bus-searched" class="target-banner">Bus schedule results updated for your selected route, date, and departure time.</div>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Search Buses by Route, Date &amp; Time</h2></div>
+      <form action="#bus-searched" method="get" class="form-grid">
+        <div class="field"><label>From (Origin)</label><input name="origin" value="Chennai" required /></div>
+        <div class="field"><label>To (Destination)</label><input name="destination" value="Bengaluru" required /></div>
+        <div class="field"><label>Travel Date</label><input type="date" name="date" value="2027-01-02" required /></div>
+        <div class="field"><label>Departure Time</label><input type="time" name="time" value="20:00" /></div>
+        <div class="field"><label>Bus Category</label>
+          <select name="category"><option>All Categories</option><option>Volvo Multi-Axle AC</option><option>Sleeper Coach</option><option>Semi-Sleeper Coach</option><option>Express Coach</option></select>
+        </div>
+        <div class="field" style="justify-content:flex-end;"><button type="submit" class="btn btn-primary">Search Buses</button></div>
+      </form>
+    </section>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <div class="bus-banner">
+          <div><strong>Volvo Multi-Axle AC</strong><div class="muted">TN-01-VL-4501</div></div>
+          <span class="badge badge-success">22 / 24 Seats Open</span>
+        </div>
+        <h3 style="margin:0 0 0.2rem;">Southern Star Volvo 9600</h3>
+        <div><strong>Chennai &rarr; Bengaluru</strong> &bull; 2027-01-02 (22:00 &rarr; 05:30)</div>
+        <div class="muted">Tour / Via Location: Kanchipuram &ndash; Vellore &ndash; Hosur Highway</div>
+        <p class="muted">Overnight luxury Volvo coach with USB-C charging, blankets, and live GPS.</p>
+        <div class="actions-row" style="justify-content:space-between;">
+          <strong style="font-size:1.15rem; color:var(--primary);">Rs. 950 / seat</strong>
+          <div class="actions-row">
+            <a href="my-bookings.html#comments" class="btn btn-sm">Comments</a>
+            <a href="book.html" class="btn btn-sm btn-primary">Select Seats &amp; Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="bus-banner">
+          <div><strong>Sleeper Coach</strong><div class="muted">TN-58-SL-8820</div></div>
+          <span class="badge badge-success">18 / 20 Seats Open</span>
+        </div>
+        <h3 style="margin:0 0 0.2rem;">Kaveri Night Sleeper</h3>
+        <div><strong>Chennai &rarr; Madurai</strong> &bull; 2027-01-02 (21:15 &rarr; 05:45)</div>
+        <div class="muted">Tour / Via Location: Trichy &ndash; Dindigul Express Corridor</div>
+        <p class="muted">Quiet flat sleeper berths with reading lamps and mineral water.</p>
+        <div class="actions-row" style="justify-content:space-between;">
+          <strong style="font-size:1.15rem; color:var(--primary);">Rs. 1,100 / seat</strong>
+          <div class="actions-row">
+            <a href="my-bookings.html#comments" class="btn btn-sm">Comments</a>
+            <a href="book.html" class="btn btn-sm btn-primary">Select Seats &amp; Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="bus-banner">
+          <div><strong>Semi-Sleeper Coach</strong><div class="muted">KA-01-SC-3310</div></div>
+          <span class="badge badge-success">26 / 28 Seats Open</span>
+        </div>
+        <h3 style="margin:0 0 0.2rem;">Nilgiri Heritage Tour Coach</h3>
+        <div><strong>Bengaluru &rarr; Mysuru</strong> &bull; 2027-01-03 (07:30 &rarr; 11:00)</div>
+        <div class="muted">Tour / Via Location: Mandya &ndash; Srirangapatna Tour Route</div>
+        <p class="muted">Scenic morning tour coach stopping near Ranganathittu and Palace gate.</p>
+        <div class="actions-row" style="justify-content:space-between;">
+          <strong style="font-size:1.15rem; color:var(--primary);">Rs. 480 / seat</strong>
+          <div class="actions-row">
+            <a href="my-bookings.html#comments" class="btn btn-sm">Comments</a>
+            <a href="book.html" class="btn btn-sm btn-primary">Select Seats &amp; Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="bus-banner">
+          <div><strong>Express Coach</strong><div class="muted">TN-37-EX-1190</div></div>
+          <span class="badge badge-success">30 / 32 Seats Open</span>
+        </div>
+        <h3 style="margin:0 0 0.2rem;">Kongu Day Express</h3>
+        <div><strong>Chennai &rarr; Coimbatore</strong> &bull; 2027-01-03 (08:00 &rarr; 16:15)</div>
+        <div class="muted">Tour / Via Location: Salem &ndash; Erode Highway</div>
+        <p class="muted">Fast daytime express coach with pushback seating and spacious legroom.</p>
+        <div class="actions-row" style="justify-content:space-between;">
+          <strong style="font-size:1.15rem; color:var(--primary);">Rs. 690 / seat</strong>
+          <div class="actions-row">
+            <a href="my-bookings.html#comments" class="btn btn-sm">Comments</a>
+            <a href="book.html" class="btn btn-sm btn-primary">Select Seats &amp; Book</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

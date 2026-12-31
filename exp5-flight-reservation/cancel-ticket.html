@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cancel Ticket Page | SkyWay GDS</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-flight">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">F</div><div>SkyWay GDS Flights</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Flight</a>
+        <a class="nav-link" href="book-ticket.html">Book Ticket</a>
+        <a class="nav-link" href="payment.html">Payment</a>
+        <a class="nav-link" href="my-tickets.html">My Ticket</a>
+        <a class="nav-link" href="booking-status.html">Booking Status</a>
+        <a class="nav-link" href="print-ticket.html">Print Ticket</a>
+        <a class="nav-link active" href="cancel-ticket.html">Cancel Ticket</a>
+        <a class="nav-link" href="feedback.html">Feedback</a>
+        <a class="nav-link" href="admin.html">Admin Report</a>
+        <a class="nav-link" href="login.html">Login / Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="fl-cancelled" class="target-banner warn">
+      Flight ticket cancelled! Seat released back to GDS inventory and refund initiated.
+    </div>
+
+    <section class="card" style="max-width:580px;">
+      <div class="card-header"><h1 class="card-title">Cancel Ticket Page</h1></div>
+      <form action="#fl-cancelled" method="get" class="form-grid">
+        <div class="field full-span"><label>Booking Reference</label><input name="ref" value="FLT80241" required /></div>
+        <div class="field full-span"><label>Registered Email</label><input type="email" name="email" value="ananya@example.com" required /></div>
+        <div class="field full-span"><label>Cancellation Reason</label><select name="reason"><option>Schedule Change</option><option>Personal Reason</option><option>Medical Emergency</option></select></div>
+        <div class="field full-span"><button type="submit" class="btn btn-danger">Cancel Flight Ticket</button></div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

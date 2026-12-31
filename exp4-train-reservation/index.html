@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RailConnect Train Reservation | CSA4305 Exp 4</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-train">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">R</div><div><div>RailConnect Reservation</div><div class="muted" style="font-size:0.75rem;">CSA4305 Lab Experiment 4</div></div></a>
+      <nav class="nav-links">
+        <a class="nav-link active" href="index.html">Search Trains</a>
+        <a class="nav-link" href="reserve.html">Reserve Ticket</a>
+        <a class="nav-link" href="pnr-status.html">PNR Status &amp; Refund</a>
+        <a class="nav-link" href="dashboard.html">My Tickets &amp; Print</a>
+        <a class="nav-link" href="admin.html">Railway Admin</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Online Railway Reservation System</h1>
+      <p>Search trains by route, date, time, and class; inspect seat availability &amp; via-station details; pay online or offline to generate your PNR; and check PNR or refund status.</p>
+    </section>
+
+    <div id="trains-searched" class="target-banner">Train-list, seat-availability, and via-details refreshed for your journey parameters.</div>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Search Trains</h2></div>
+      <form action="#trains-searched" method="get" class="form-grid">
+        <div class="field"><label>Origin Station</label><input name="origin" value="Chennai Central (MAS)" required /></div>
+        <div class="field"><label>Destination Station</label><input name="destination" value="Bengaluru City (SBC)" required /></div>
+        <div class="field"><label>Date of Journey</label><input type="date" name="date" value="2027-01-04" required /></div>
+        <div class="field"><label>Class Type</label>
+          <select name="class"><option>All Classes</option><option>1A</option><option>2A</option><option>3A</option><option>SL</option><option>CC</option></select>
+        </div>
+        <div class="field" style="justify-content:flex-end;"><button type="submit" class="btn btn-primary">Search Trains</button></div>
+      </form>
+    </section>
+
+    <article class="card">
+      <div class="card-header">
+        <div>
+          <h3 style="margin:0;">12639 &mdash; Brindavan Superfast Express</h3>
+          <div class="muted">Zone: SR (Southern) &bull; 2027-01-04</div>
+        </div>
+        <span class="badge badge-primary">07:50 &rarr; 13:30 (5h 40m)</span>
+      </div>
+      <p><strong>Route:</strong> Chennai Central (MAS) &rarr; Bengaluru City (SBC)</p>
+      <details open>
+        <summary>Via-Details (Intermediate Stations &amp; Timings)</summary>
+        <div class="muted">Arakkonam Jn (08:40) &rarr; Katpadi Jn (09:35) &rarr; Jolarpettai Jn (10:55) &rarr; Krishnarajapuram (12:40)</div>
+      </details>
+      <div class="actions-row" style="margin-top:0.75rem;">
+        <a href="reserve.html" class="btn btn-sm btn-primary">1A &bull; Rs. 2,400 &bull; AVL 4</a>
+        <a href="reserve.html" class="btn btn-sm btn-primary">2A &bull; Rs. 1,450 &bull; AVL 12</a>
+        <a href="reserve.html" class="btn btn-sm btn-primary">3A &bull; Rs. 980 &bull; AVL 22</a>
+        <a href="reserve.html" class="btn btn-sm btn-primary">SL &bull; Rs. 420 &bull; AVL 45</a>
+        <a href="reserve.html" class="btn btn-sm btn-primary">CC &bull; Rs. 790 &bull; AVL 28</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <div>
+          <h3 style="margin:0;">12637 &mdash; Pandian Superfast Express</h3>
+          <div class="muted">Zone: SR (Southern) &bull; 2027-01-04</div>
+        </div>
+        <span class="badge badge-primary">21:20 &rarr; 05:10 (7h 50m)</span>
+      </div>
+      <p><strong>Route:</strong> Chennai Egmore (MS) &rarr; Madurai Jn (MDU)</p>
+      <details>
+        <summary>Via-Details (Intermediate Stations &amp; Timings)</summary>
+        <div class="muted">Tambaram (21:50) &rarr; Villupuram (23:45) &rarr; Tiruchirappalli (02:15) &rarr; Dindigul (03:45)</div>
+      </details>
+      <div class="actions-row" style="margin-top:0.75rem;">
+        <a href="reserve.html" class="btn btn-sm btn-primary">1A &bull; Rs. 2,400 &bull; AVL 6</a>
+        <a href="reserve.html" class="btn btn-sm btn-primary">2A &bull; Rs. 1,450 &bull; AVL 18</a>
+        <a href="reserve.html" class="btn btn-sm btn-primary">3A &bull; Rs. 980 &bull; AVL 30</a>
+        <a href="reserve.html" class="btn btn-sm">SL &bull; Rs. 420 &bull; RAC 7</a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

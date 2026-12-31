@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Librarian Admin Dashboard | Central College Library</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">L</div><div>Central College Library</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Catalog</a>
+        <a class="nav-link" href="book-details.html">Book Details</a>
+        <a class="nav-link" href="materials.html">Study Materials</a>
+        <a class="nav-link" href="student.html">Student Dashboard</a>
+        <a class="nav-link active" href="admin.html">Librarian Admin</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="book-added" class="target-banner">Book added to catalog inventory!</div>
+    <div id="book-issued" class="target-banner">Book issued to student with Issue Date &amp; Exp Date recorded!</div>
+    <div id="book-returned" class="target-banner">Book marked as Returned and available copies updated!</div>
+    <div id="fine-created" class="target-banner warn">Fine recorded against student account!</div>
+    <div id="material-updated" class="target-banner">Study material (Year &amp; Semester wise) updated!</div>
+
+    <div class="grid grid-4" style="margin-bottom:1rem;">
+      <div class="stat-card"><div class="stat-label">Book Titles</div><div class="stat-value">6</div></div>
+      <div class="stat-card"><div class="stat-label">Active Issues</div><div class="stat-value">2</div></div>
+      <div class="stat-card"><div class="stat-label">Pending Fines</div><div class="stat-value">Rs. 30</div></div>
+      <div class="stat-card"><div class="stat-label">Materials</div><div class="stat-value">5</div></div>
+    </div>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Add Book</h2></div>
+        <form action="#book-added" method="get" class="form-grid">
+          <div class="field"><label>ISBN</label><input name="isbn" placeholder="978-013..." required /></div>
+          <div class="field"><label>Title</label><input name="title" required /></div>
+          <div class="field"><label>Author</label><input name="author" required /></div>
+          <div class="field"><label>Category</label><input name="category" value="Programming" required /></div>
+          <div class="field"><label>Total Copies</label><input type="number" min="1" name="copies" value="5" required /></div>
+          <div class="field"><label>Shelf Location</label><input name="shelf" value="CS-108" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Add Book</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Issue Book for Student</h2></div>
+        <form action="#book-issued" method="get" class="form-grid">
+          <div class="field"><label>Student</label>
+            <select name="student"><option>Arjun Kumar (CSA2301)</option><option>Priya Sharma (CSA2302)</option></select>
+          </div>
+          <div class="field"><label>Book</label>
+            <select name="book"><option>Introduction to Algorithms</option><option>Learning Web Design</option></select>
+          </div>
+          <div class="field"><label>Issue Date</label><input type="date" name="issue_date" value="2026-12-31" required /></div>
+          <div class="field"><label>Exp Date (Due)</label><input type="date" name="exp_date" value="2027-01-14" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-success">Issue Book</button></div>
+        </form>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Update / Delete Book Inventory</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Title</th><th>ISBN</th><th>Available / Total</th><th>Shelf</th><th>Actions</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>The C Programming Language</td><td>978-0131103627</td><td>5 / 6</td><td>CS-101</td>
+              <td class="actions-row"><a href="#book-added" class="btn btn-sm">Update</a><a href="#book-added" class="btn btn-sm btn-danger">Delete</a></td>
+            </tr>
+            <tr>
+              <td>Introduction to Algorithms</td><td>978-0262033848</td><td>4 / 5</td><td>CS-104</td>
+              <td class="actions-row"><a href="#book-added" class="btn btn-sm">Update</a><a href="#book-added" class="btn btn-sm btn-danger">Delete</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Return Book Status</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Student</th><th>Book</th><th>Issue Date</th><th>Exp Date</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Arjun Kumar (CSA2301)</td><td>The C Programming Language</td><td>2026-12-11</td><td>2026-12-25</td>
+              <td><span class="badge badge-danger">Overdue (6d)</span></td>
+              <td><a href="#book-returned" class="btn btn-sm btn-primary">Mark Returned</a></td>
+            </tr>
+            <tr>
+              <td>Priya Sharma (CSA2302)</td><td>Designing Data-Intensive Apps</td><td>2026-12-01</td><td>2026-12-15</td>
+              <td><span class="badge badge-success">Returned</span></td>
+              <td class="muted">Completed</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Make Fine</h2></div>
+        <form action="#fine-created" method="get" class="form-grid">
+          <div class="field"><label>Student</label><select name="student"><option>Arjun Kumar (CSA2301)</option><option>Priya Sharma (CSA2302)</option></select></div>
+          <div class="field"><label>Fine Amount (Rs.)</label><input type="number" min="5" name="amount" value="50" required /></div>
+          <div class="field full-span"><label>Reason</label><input name="reason" placeholder="Overdue return / damaged cover" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-warning">Make Fine</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Update &amp; View Material (Year / Semester Wise)</h2></div>
+        <form action="#material-updated" method="get" class="form-grid">
+          <div class="field"><label>Title</label><input name="title" value="CSA4305 Unit 1-5 Notes" required /></div>
+          <div class="field"><label>Subject</label><input name="subject" value="Internet Programming" required /></div>
+          <div class="field"><label>Year</label><select name="year"><option>1</option><option>2</option><option selected>3</option><option>4</option></select></div>
+          <div class="field"><label>Semester</label><select name="semester"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option><option>8</option></select></div>
+          <div class="field full-span"><textarea name="content" rows="2" required>HTML5 Semantic Elements, CSS3 Flexbox/Grid, Responsive Web Design.</textarea></div>
+          <div class="field full-span actions-row">
+            <button type="submit" class="btn btn-primary">Update Material</button>
+            <a href="materials.html" class="btn">View All Materials</a>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Details | Central College Library</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">L</div><div>Central College Library</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Catalog</a>
+        <a class="nav-link active" href="book-details.html">Book Details</a>
+        <a class="nav-link" href="materials.html">Study Materials</a>
+        <a class="nav-link" href="student.html">Student Dashboard</a>
+        <a class="nav-link" href="admin.html">Librarian Admin</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="borrow-requested" class="target-banner">
+      Borrow request submitted to the Circulation Desk! Track Issue Date &amp; Exp Date in your Student Dashboard.
+    </div>
+
+    <article class="card">
+      <div class="card-header">
+        <div>
+          <span class="badge badge-primary">Programming</span>
+          <h1 style="margin:0.35rem 0 0;">The C Programming Language (2nd Edition)</h1>
+        </div>
+        <span class="badge badge-success">5 of 6 Copies Available</span>
+      </div>
+
+      <div class="grid grid-3" style="margin:0.85rem 0;">
+        <div><div class="muted">Author(s)</div><strong>Brian W. Kernighan &amp; Dennis M. Ritchie</strong></div>
+        <div><div class="muted">ISBN-13</div><strong>978-0131103627</strong></div>
+        <div><div class="muted">Publisher &amp; Year</div><strong>Prentice Hall (1988)</strong></div>
+        <div><div class="muted">Shelf Location</div><strong>CS-101 (Block A, Floor 1)</strong></div>
+        <div><div class="muted">Loan Period</div><strong>14 Days (Rs. 5/day overdue fine)</strong></div>
+        <div><div class="muted">Call Number</div><strong>QA76.73.C15 K47</strong></div>
+      </div>
+
+      <p><strong>Synopsis:</strong> The definitive textbook on C programming covering types, operators, control flow, functions, pointers, arrays, structures, and UNIX system interfaces.</p>
+
+      <form action="#borrow-requested" method="get" class="form-grid" style="margin-top:1rem;">
+        <div class="field"><label>Student Roll No</label><input type="text" name="roll" value="CSA2301" required /></div>
+        <div class="field"><label>Preferred Issue Date</label><input type="date" name="issue_date" value="2026-12-31" required /></div>
+        <div class="field" style="justify-content:flex-end;">
+          <button type="submit" class="btn btn-primary">Request Book Issue</button>
+        </div>
+      </form>
+    </article>
+
+    <article class="card" id="clrs">
+      <div class="card-header">
+        <h2 class="card-title">Introduction to Algorithms (4th Edition) — CLRS</h2>
+        <span class="badge badge-success">4 of 5 Available</span>
+      </div>
+      <p class="muted">ISBN: 978-0262033848 &bull; MIT Press &bull; Shelf: CS-104</p>
+      <p>Covers sorting, dynamic programming, greedy algorithms, graph algorithms, amortized analysis, and NP-completeness.</p>
+    </article>
+
+    <article class="card" id="ddia">
+      <div class="card-header">
+        <h2 class="card-title">Designing Data-Intensive Applications</h2>
+        <span class="badge badge-success">3 of 4 Available</span>
+      </div>
+      <p class="muted">ISBN: 978-1491950296 &bull; O'Reilly Media &bull; Shelf: DB-301</p>
+      <p>Explores reliability, scalability, replication, partitioning, transactions, and batch/stream processing architectures.</p>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+CSA4305 INTERNET PROGRAMMING - STUDY MATERIAL
+Year: 3 | Semester: 5 | Subject: Web Technologies
+
+UNIT 1: HTML5 Semantic Structure, Forms, Tables, Validation
+UNIT 2: CSS3 Box Model, Flexbox, CSS Grid, Media Queries, :target Selectors
+UNIT 3: Responsive Web Design & Accessibility

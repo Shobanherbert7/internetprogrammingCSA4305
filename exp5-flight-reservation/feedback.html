@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Feedback Page | SkyWay GDS</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-flight">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">F</div><div>SkyWay GDS Flights</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Flight</a>
+        <a class="nav-link" href="book-ticket.html">Book Ticket</a>
+        <a class="nav-link" href="payment.html">Payment</a>
+        <a class="nav-link" href="my-tickets.html">My Ticket</a>
+        <a class="nav-link" href="booking-status.html">Booking Status</a>
+        <a class="nav-link" href="print-ticket.html">Print Ticket</a>
+        <a class="nav-link" href="cancel-ticket.html">Cancel Ticket</a>
+        <a class="nav-link active" href="feedback.html">Feedback</a>
+        <a class="nav-link" href="admin.html">Admin Report</a>
+        <a class="nav-link" href="login.html">Login / Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="fb-saved" class="target-banner">Thank you! Your customer feedback has been recorded.</div>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h1 class="card-title">Customer Feedback Page</h1></div>
+        <form action="#fb-saved" method="get" class="form-grid">
+          <div class="field"><label>Your Name</label><input name="name" required /></div>
+          <div class="field"><label>Airline</label><select name="airline"><option>Air India</option><option>IndiGo</option><option>Vistara</option><option>Emirates</option></select></div>
+          <div class="field"><label>Rating</label><select name="rating"><option>5 Stars</option><option>4 Stars</option><option>3 Stars</option><option>2 Stars</option><option>1 Star</option></select></div>
+          <div class="field full-span"><label>Comments</label><textarea name="comments" rows="4" required></textarea></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Submit Feedback</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Recent Passenger Feedback</h2></div>
+        <div style="padding-bottom:0.65rem; border-bottom:1px solid var(--border); margin-bottom:0.65rem;">
+          <strong>Ananya Iyer</strong> on <strong>Air India</strong> &bull; <span class="badge badge-warning">5 / 5</span>
+          <div class="muted">"Smooth e-ticket issuance and comfortable Economy legroom on AI-540."</div>
+        </div>
+        <div>
+          <strong>Vikram S.</strong> on <strong>Vistara</strong> &bull; <span class="badge badge-warning">5 / 5</span>
+          <div class="muted">"On-time departure and great meal service."</div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

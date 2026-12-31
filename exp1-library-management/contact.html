@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Library | Central College Library</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">L</div><div>Central College Library</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Catalog</a>
+        <a class="nav-link" href="book-details.html">Book Details</a>
+        <a class="nav-link" href="materials.html">Study Materials</a>
+        <a class="nav-link" href="student.html">Student Dashboard</a>
+        <a class="nav-link" href="admin.html">Librarian Admin</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="sent" class="target-banner">Thank you! Your message has been sent to the Central College Library helpdesk.</div>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h1 class="card-title">Contact Library Form</h1></div>
+        <form action="#sent" method="get" class="form-grid">
+          <div class="field"><label>Your Name</label><input name="name" required /></div>
+          <div class="field"><label>Email</label><input type="email" name="email" required /></div>
+          <div class="field full-span"><label>Subject</label><input name="subject" required /></div>
+          <div class="field full-span"><label>Message</label><textarea name="message" rows="4" required></textarea></div>
+          <div class="field full-span"><button type="submit" class="btn btn-primary">Send Message</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Library Hours &amp; Helpdesk</h2></div>
+        <p><strong>Location:</strong> Academic Block A, Ground Floor</p>
+        <p><strong>Hours:</strong> Mon &ndash; Sat, 8:00 AM to 8:00 PM</p>
+        <p><strong>Email:</strong> librarian@college.edu</p>
+        <p><strong>Phone:</strong> +91-44-2745-1000</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grand Horizon Hotel Room Booking | CSA4305 Exp 2</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-hotel">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">H</div><div><div>Grand Horizon Hotel</div><div class="muted" style="font-size:0.75rem;">CSA4305 Lab Experiment 2</div></div></a>
+      <nav class="nav-links">
+        <a class="nav-link active" href="index.html">Search Rooms</a>
+        <a class="nav-link" href="booking.html">Book &amp; Pay</a>
+        <a class="nav-link" href="dashboard.html">My Bookings &amp; Profile</a>
+        <a class="nav-link" href="pages.html">Hotel Info &amp; Q&amp;A</a>
+        <a class="nav-link" href="admin.html">Admin Panel</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Online Hotel Room Booking &amp; Availability</h1>
+      <p>Search rooms by destination, dates, and guests. Explore all four room categories, check availability, book securely, and manage reservations up to 3 days before arrival.</p>
+    </section>
+
+    <div id="availability-ok" class="target-banner">
+      Availability checked! All 4 room types currently have rooms open for your selected dates.
+    </div>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Search Hotels &amp; Check Room Availability</h2></div>
+      <form action="#availability-ok" method="get" class="form-grid">
+        <div class="field"><label>Destination</label><input name="destination" value="Chennai Marina Grand" required /></div>
+        <div class="field"><label>Check-In Date</label><input type="date" name="check_in" value="2027-01-10" required /></div>
+        <div class="field"><label>Check-Out Date</label><input type="date" name="check_out" value="2027-01-12" required /></div>
+        <div class="field"><label>Number of Guests</label><input type="number" min="1" max="6" name="guests" value="2" required /></div>
+        <div class="field" style="justify-content:flex-end;"><button type="submit" class="btn btn-primary">Check Availability</button></div>
+      </form>
+    </section>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-primary">Type 1 &bull; Chennai Marina Grand</span>
+          <span class="badge badge-success">8 Rooms Available</span>
+        </div>
+        <h3 style="margin:0.45rem 0 0.2rem;">Standard Single</h3>
+        <div style="font-size:1.25rem; font-weight:800; color:var(--primary);">Rs. 2,200 <span class="muted" style="font-size:0.85rem;">/ night &bull; Max 1 Guest</span></div>
+        <p class="muted">Free Wi-Fi, AC, Smart TV, Work Desk, Complimentary Breakfast.</p>
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-warning">Rating: 4.5 / 5 (24 reviews)</span>
+          <a href="booking.html" class="btn btn-sm btn-primary">Book Room</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-primary">Type 2 &bull; Chennai Marina Grand</span>
+          <span class="badge badge-success">5 Rooms Available</span>
+        </div>
+        <h3 style="margin:0.45rem 0 0.2rem;">Deluxe Double</h3>
+        <div style="font-size:1.25rem; font-weight:800; color:var(--primary);">Rs. 3,800 <span class="muted" style="font-size:0.85rem;">/ night &bull; Max 3 Guests</span></div>
+        <p class="muted">King Bed, Sea Breeze Balcony, Wi-Fi, Mini Fridge, Breakfast.</p>
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-warning">Rating: 4.8 / 5 (41 reviews)</span>
+          <a href="booking.html" class="btn btn-sm btn-primary">Book Room</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-primary">Type 3 &bull; Bengaluru Gardenia Wing</span>
+          <span class="badge badge-success">4 Rooms Available</span>
+        </div>
+        <h3 style="margin:0.45rem 0 0.2rem;">Executive Suite</h3>
+        <div style="font-size:1.25rem; font-weight:800; color:var(--primary);">Rs. 6,200 <span class="muted" style="font-size:0.85rem;">/ night &bull; Max 4 Guests</span></div>
+        <p class="muted">Separate Living Area, Bathtub, Executive Lounge Access, Airport Pickup.</p>
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-warning">Rating: 4.9 / 5 (18 reviews)</span>
+          <a href="booking.html" class="btn btn-sm btn-primary">Book Room</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-primary">Type 4 &bull; Chennai Marina Grand</span>
+          <span class="badge badge-success">2 Rooms Available</span>
+        </div>
+        <h3 style="margin:0.45rem 0 0.2rem;">Presidential Suite</h3>
+        <div style="font-size:1.25rem; font-weight:800; color:var(--primary);">Rs. 11,500 <span class="muted" style="font-size:0.85rem;">/ night &bull; Max 6 Guests</span></div>
+        <p class="muted">2 Bedrooms, Private Dining, Butler Service, Ocean Terrace, Spa Access.</p>
+        <div class="actions-row" style="justify-content:space-between;">
+          <span class="badge badge-warning">Rating: 5.0 / 5 (11 reviews)</span>
+          <a href="booking.html" class="btn btn-sm btn-primary">Book Room</a>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

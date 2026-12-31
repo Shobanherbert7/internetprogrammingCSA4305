@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Select Seats &amp; Book Bus | ExpressBus</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-bus">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">B</div><div>ExpressBus Booking</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Buses</a>
+        <a class="nav-link active" href="book.html">Select Seats &amp; Book</a>
+        <a class="nav-link" href="my-bookings.html">My Tickets &amp; Comments</a>
+        <a class="nav-link" href="admin.html">Admin &amp; Reports</a>
+        <a class="nav-link" href="login.html">Login / Register / Password</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="confirmed" class="target-banner">
+      Ticket Confirmed (Ref: BUS-772109)! E-ticket confirmation sent to your email. View it in <a href="my-bookings.html">My Tickets</a>.
+    </div>
+
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h1 class="card-title">Book Bus Ticket &mdash; Southern Star Volvo 9600 (TN-01-VL-4501)</h1>
+          <div class="muted">Chennai &rarr; Bengaluru &bull; 2027-01-02 (22:00) &bull; Rs. 950 / seat</div>
+        </div>
+        <span class="badge badge-primary">Pure-CSS Seat Selector</span>
+      </div>
+
+      <form action="#confirmed" method="get" class="grid grid-2">
+        <div>
+          <h3 style="margin-top:0;">1. Select Available Seats</h3>
+          <p class="muted">Click any open seat below (greyed seats S1, S2 are already booked):</p>
+          <div class="seat-grid">
+            <div class="seat-item"><input class="seat-input" type="checkbox" id="s1" disabled /><label class="seat-label" for="s1">S1</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" id="s2" disabled /><label class="seat-label" for="s2">S2</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S3" id="s3" /><label class="seat-label" for="s3">S3</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S4" id="s4" /><label class="seat-label" for="s4">S4</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S5" id="s5" checked /><label class="seat-label" for="s5">S5</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S6" id="s6" /><label class="seat-label" for="s6">S6</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S7" id="s7" /><label class="seat-label" for="s7">S7</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S8" id="s8" /><label class="seat-label" for="s8">S8</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S9" id="s9" /><label class="seat-label" for="s9">S9</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S10" id="s10" /><label class="seat-label" for="s10">S10</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S11" id="s11" /><label class="seat-label" for="s11">S11</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S12" id="s12" /><label class="seat-label" for="s12">S12</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S13" id="s13" /><label class="seat-label" for="s13">S13</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S14" id="s14" /><label class="seat-label" for="s14">S14</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S15" id="s15" /><label class="seat-label" for="s15">S15</label></div>
+            <div class="seat-item"><input class="seat-input" type="checkbox" name="seat" value="S16" id="s16" /><label class="seat-label" for="s16">S16</label></div>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <h3 class="full-span" style="margin:0;">2. Passenger &amp; Payment Gateway</h3>
+          <div class="field"><label>Passenger Name</label><input name="passenger_name" value="Divya Krishnan" required /></div>
+          <div class="field"><label>Age</label><input type="number" min="1" max="120" name="age" value="24" required /></div>
+          <div class="field"><label>Phone</label><input name="phone" value="9845012345" required /></div>
+          <div class="field"><label>Email</label><input type="email" name="email" value="divya@example.com" required /></div>
+          <div class="field"><label>Payment Method</label><select name="payment"><option>UPI</option><option>Credit / Debit Card</option><option>NetBanking</option></select></div>
+          <div class="field"><label>UPI / Card Reference</label><input name="ref" value="divya@upi" required /></div>
+          <div class="field full-span"><button type="submit" class="btn btn-success">Pay &amp; Confirm Ticket</button></div>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

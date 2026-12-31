@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Check PNR Status &amp; Refund Rules | RailConnect</title>
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body class="theme-train">
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><div class="brand-badge">R</div><div>RailConnect Reservation</div></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Search Trains</a>
+        <a class="nav-link" href="reserve.html">Reserve Ticket</a>
+        <a class="nav-link active" href="pnr-status.html">PNR Status &amp; Refund</a>
+        <a class="nav-link" href="dashboard.html">My Tickets &amp; Print</a>
+        <a class="nav-link" href="admin.html">Railway Admin</a>
+        <a class="nav-link" href="login.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="pnr-result" class="target-banner">
+      PNR Status Found &mdash; <strong>PNR4012891</strong>: <span class="badge badge-success">Confirmed</span> (Coach B1, Seat 22, Train 12639 Brindavan Express).
+    </div>
+    <div id="cancel-requested" class="target-banner warn">
+      Cancellation request submitted for PNR! Eligible Refund: <strong>90% (Rs. 882)</strong>. Pending Railway Admin approval to pass refundable amount to your account.
+    </div>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <div class="card-header"><h1 class="card-title">Check PNR Status</h1></div>
+        <form action="#pnr-result" method="get" class="form-grid">
+          <div class="field"><label>Enter PNR Number</label><input name="pnr" value="PNR4012891" required /></div>
+          <div class="field" style="justify-content:flex-end;"><button type="submit" class="btn btn-primary">Check PNR Status</button></div>
+        </form>
+
+        <h3 style="margin:1.1rem 0 0.5rem;">Sample PNR Status Records</h3>
+        <table>
+          <thead><tr><th>PNR No</th><th>Train</th><th>Class</th><th>PNR Status</th></tr></thead>
+          <tbody>
+            <tr><td><strong>PNR4012891</strong></td><td>12639 Brindavan Exp</td><td>3A</td><td><span class="badge badge-success">Confirmed</span></td></tr>
+            <tr><td><strong>PNR4012892</strong></td><td>12637 Pandian Exp</td><td>SL</td><td><span class="badge badge-warning">RAC-7</span></td></tr>
+            <tr><td><strong>PNR4012893</strong></td><td>12007 Shatabdi Exp</td><td>CC</td><td><span class="badge badge-danger">Waiting List (WL-4)</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Refund Rules &amp; Cancel by PNR</h2></div>
+        <table>
+          <thead><tr><th>Reservation / Cancellation Window</th><th>Example Fare</th><th>Refundable %</th></tr></thead>
+          <tbody>
+            <tr><td>&gt; 48 hours before departure</td><td>Rs. 980</td><td><strong>90% (Rs. 882)</strong></td></tr>
+            <tr><td>12 &ndash; 48 hours before departure</td><td>Rs. 980</td><td><strong>75% (Rs. 735)</strong></td></tr>
+            <tr><td>4 &ndash; 12 hours before departure</td><td>Rs. 980</td><td><strong>50% (Rs. 490)</strong></td></tr>
+            <tr><td>&lt; 4 hours before departure</td><td>Rs. 980</td><td><strong>0% (Rs. 0)</strong></td></tr>
+          </tbody>
+        </table>
+
+        <form action="#cancel-requested" method="get" class="form-grid" style="margin-top:1rem;">
+          <div class="field"><label>PNR No to Cancel</label><input name="cancel_pnr" value="PNR4012891" required /></div>
+          <div class="field" style="justify-content:flex-end;"><button type="submit" class="btn btn-danger">Submit Cancel Ticket Request</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
