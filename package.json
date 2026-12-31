@@ -1,0 +1,17 @@
+{
+  "name": "internet-programming-csa4305",
+  "version": "1.0.0",
+  "description": "CSA4305 Internet Programming Lab Experiments 1-5: Library, Hotel, Bus, Train, and Flight full-stack web applications",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "exp1": "node exp1-library-management/server.js",
+    "exp2": "node exp2-hotel-booking/server.js",
+    "exp3": "node exp3-bus-booking/server.js",
+    "exp4": "node exp4-train-reservation/server.js",
+    "exp5": "node exp5-flight-reservation/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
